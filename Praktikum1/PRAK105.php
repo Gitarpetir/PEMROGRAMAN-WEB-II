@@ -20,7 +20,7 @@ $smartphones = [
 
         th, td {
             border: 1px solid #000; 
-            padding: 8px 12px; 
+            padding: 1px 1px; 
             text-align: left; 
         }
 
@@ -28,7 +28,7 @@ $smartphones = [
             background-color: red;
             font-size: 24px;
             font-weight: bold;
-            padding: 15px;
+            padding: 16px 1px;
         }
     </style>
 </head>

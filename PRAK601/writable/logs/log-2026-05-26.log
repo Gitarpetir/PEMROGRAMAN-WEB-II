@@ -1,0 +1,11 @@
+CRITICAL - 2026-05-26 07:24:53 --> CodeIgniter\HTTP\Exceptions\BadRequestException: The URI you submitted has disallowed characters: "alfi.jpeg Muhammad Alfi Gunawan&background=ffffff&color=0d6efd&size=160&bold=true"
+[Method: GET, Route: images/alfi.jpeg%20Muhammad%20Alfi%20Gunawan&background=ffffff&color=0d6efd&size=160&bold=true]
+in SYSTEMPATH\Router\Router.php on line 766.
+ 1 SYSTEMPATH\Router\Router.php(217): CodeIgniter\Router\Router->checkDisallowedChars('images/alfi.jpeg Muhammad Alfi Gunawan&background=ffffff&color=0d6efd&size=160&bold=true')
+ 2 SYSTEMPATH\CodeIgniter.php(852): CodeIgniter\Router\Router->handle('images/alfi.jpeg Muhammad Alfi Gunawan&background=ffffff&color=0d6efd&size=160&bold=true')
+ 3 SYSTEMPATH\CodeIgniter.php(464): CodeIgniter\CodeIgniter->tryToRouteIt(Object(CodeIgniter\Router\RouteCollection))
+ 4 SYSTEMPATH\CodeIgniter.php(363): CodeIgniter\CodeIgniter->handleRequest(null, Object(Config\Cache), false)
+ 5 SYSTEMPATH\Boot.php(417): CodeIgniter\CodeIgniter->run()
+ 6 SYSTEMPATH\Boot.php(68): CodeIgniter\Boot::runCodeIgniter(Object(CodeIgniter\CodeIgniter))
+ 7 FCPATH\index.php(59): CodeIgniter\Boot::bootWeb(Object(Config\Paths))
+ 8 SYSTEMPATH\rewrite.php(44): require_once('C:\\xampp\\htdocs\\Praktikum\\PRAK601\\public\\index.php')

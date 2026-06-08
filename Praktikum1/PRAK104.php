@@ -20,7 +20,7 @@ $smartphones = [
 
         th, td {
             border: 1px solid #000; 
-            padding: 8px 12px; 
+            padding: 1px 1px; 
             text-align: left; 
         }
     </style>
